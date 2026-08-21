@@ -1,0 +1,17 @@
+/* Centrar el contenedor en toda la pantalla */
+body {
+  margin: 0;
+  height: 100vh; /* Ocupa el 100% de la altura de la pantalla */
+  display: flex;
+  justify-content: center; /* Centra horizontalmente */
+  align-items: center;     /* Centra verticalmente */
+  background-color: #f0f2f5;
+}
+
+/* Alinear el input y el botón en columna */
+.container {
+  display: flex;
+  flex-direction: column; /* Coloca los elementos uno debajo del otro */
+  gap: 12px;              /* Espacio entre el input y el botón */
+  width: 300px;           /* Ancho del bloque */
+}
