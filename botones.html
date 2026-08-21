@@ -8,10 +8,19 @@
 </head>
 <body>
     <main class="container">
-        <input type="text" id="videoUrl" placeholder="Pega el enlace de YouTube aquí...">
+        <input type="text" id="videoUrl" placeholder="pegar url "><!-- campo de texto -->
         <button type="button" id="downloadBtn">
         <span>Download</span>
-    </button>
-</main>
+        </button>
+        <!-- fondo oscuro -->
+        <div id="overlay" class="overlay">
+         <div class="modal">
+            <p style="font-family: Arial, sans-serif;">Tipo de formato</p>
+            <button type="button" id="formato1">musica</button> <button type="button" id="formato2">video</button>
+            <button type="button" id="Download1Btn">Descargar</button>
+         </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
 </body>
 </html>
