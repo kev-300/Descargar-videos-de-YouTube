@@ -17,3 +17,15 @@ formato1Btn.addEventListener('click', () => {
 
   overlay.style.display = 'none'; 
 });
+
+//cambia el color del voton audio al seleccionarse
+document.getElementById('formato1').addEventListener('click', () => {
+  document.getElementById('formato1').classList.add('selected');
+  document.getElementById('formato2').classList.remove('selected');
+});
+
+//cambia el color del boton video al seleccionarse
+document.getElementById('formato2').addEventListener('click', () => {
+  document.getElementById('formato2').classList.add('selected');
+  document.getElementById('formato1').classList.remove('selected');
+});

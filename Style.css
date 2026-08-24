@@ -53,6 +53,33 @@ body {
 #Download1Btn {
   position: absolute;
   bottom: 20px;
-  left: 50%;
+  left: 50%;/*posicion por medio de pixeles a la izquierda*/
   transform: translateX(-50%);
+}
+
+#formato1, #formato2 {
+  padding: 18px 20px; /*ancho y largo*/
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/*identificador de selección*/
+.selected {
+  background: #b4b4b4;
+  color: #000000;
+}
+
+/* contenedor principal */
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centrar items */
+  gap: 1.5rem;        /* espacio de items */
+  padding-bottom: 120px;
+}
+
+#calidad {
+  width: 100%;
+  max-width: 170px;
 }
